@@ -4,3 +4,4 @@ entities:
   - switch.schakelaar_terrasverlichting
   - switch.schakelaar_buitenverlichting_schuifdeur
   - switch.buiten_schakelaar_opritverlichting
+  - switch.meterkast_buitenverlichting
