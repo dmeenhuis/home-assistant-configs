@@ -18,7 +18,7 @@
 
         {# Reference values for 50°N #} 
         {% set summer = -3 %}
-        {% set winter = -0.39 %}
+        {% set winter = -2.8 %}
 
         {# Sinusoidal interpolation (physically correct) #}
         {# Day 80.75 ≈ March 21 (spring equinox) as reference #}
@@ -43,7 +43,7 @@
         {% set lat = state_attr('zone.home', 'latitude') | float(52.0) %}
 
         {# Reference values for 50°N #}
-        {% set summer = -1.5 %}
+        {% set summer = -4.5 %}
         {% set winter = 0.7 %}
 
         {# Sinusoidal interpolation (physically correct) #}
