@@ -23,6 +23,8 @@ homeassistant:
         - 127.0.0.1
         - ::1
         - 192.168.1.0/24
+  auth_mfa_modules:
+    - type: totp
 
 sun:
 frontend:
